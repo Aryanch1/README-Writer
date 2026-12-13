@@ -1,0 +1,3 @@
+<project><modelVersion>4.0.0</modelVersion><groupId>demo</groupId><artifactId>task-api</artifactId>
+<dependencies><dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-web</artifactId></dependency>
+<dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId></dependency></dependencies></project>
