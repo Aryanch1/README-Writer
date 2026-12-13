@@ -1,0 +1,4 @@
+[project]
+name = "weatherlib"
+description = "Small helpers that turn raw weather numbers into plain sentences."
+version = "0.1.0"
