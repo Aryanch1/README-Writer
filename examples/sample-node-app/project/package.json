@@ -1,0 +1,11 @@
+{
+  "name": "pantry-timer",
+  "version": "1.0.0",
+  "description": "Counts down several kitchen timers at once and names each one.",
+  "license": "MIT",
+  "main": "dist/src/index.js",
+  "bin": { "pantry-timer": "dist/src/cli.js" },
+  "scripts": { "build": "tsc -p tsconfig.json", "start": "node dist/src/cli.js", "test": "node --test" },
+  "dependencies": { "commander": "^12.1.0" },
+  "devDependencies": { "typescript": "^5.7.0" }
+}
