@@ -1,0 +1,3 @@
+[project]
+name = "weatherlib"
+description = "Small helpers for weather text."
