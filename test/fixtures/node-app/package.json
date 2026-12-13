@@ -1,0 +1,11 @@
+{
+  "name": "tiny-notes-api",
+  "version": "0.3.0",
+  "description": "A tiny notes API for local demos.",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "bin": { "tiny-notes": "dist/cli.js" },
+  "scripts": { "build": "tsc", "start": "node dist/index.js", "test": "node --test" },
+  "dependencies": { "express": "^4.19.0" },
+  "devDependencies": { "typescript": "^5.7.0" }
+}
